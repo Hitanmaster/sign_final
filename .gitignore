@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Auto-generated TLS certificates (private key)
+certs/
+
+# Large / temporary raw datasets & archives
+raw_include/
+*.zip
+*.part
+
+# Auto-downloaded MediaPipe .task assets (fetched automatically on first run)
+mp_models/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
